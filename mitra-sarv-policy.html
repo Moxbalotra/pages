@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Child Safety Standards Policy of Mitra Sarv Samaj Seva Foundation.">
+  <meta name="robots" content="index, follow">
+  <title>Child Safety Standards Policy | Mitra Sarv Samaj Seva Foundation</title>
+  <style>
+    :root {
+      --green: #174b3b;
+      --green-dark: #10382f;
+      --gold: #c99b4a;
+      --ink: #26332e;
+      --muted: #68766f;
+      --page: #f3f6f3;
+      --line: #e3e9e4;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.7;
+    }
+    .hero {
+      padding: 48px 20px 38px;
+      color: var(--white);
+      text-align: center;
+      background: linear-gradient(135deg, var(--green-dark), #23634d);
+      border-bottom: 5px solid var(--gold);
+    }
+    .shield {
+      display: inline-grid;
+      place-items: center;
+      width: 54px;
+      height: 54px;
+      margin-bottom: 12px;
+      border: 1px solid rgba(255,255,255,.3);
+      border-radius: 16px;
+      background: rgba(255,255,255,.1);
+      font-size: 27px;
+    }
+    .hero h1 {
+      max-width: 900px;
+      margin: 0 auto 12px;
+      font-size: clamp(25px, 4.5vw, 39px);
+      line-height: 1.2;
+      letter-spacing: .3px;
+    }
+    .hero h2 {
+      margin: 0;
+      color: #f4e4c4;
+      font-size: clamp(20px, 3vw, 27px);
+    }
+    .hero .tagline {
+      margin: 10px auto 0;
+      color: #e2eee8;
+      font-size: 15px;
+    }
+    .hero .eyebrow {
+      margin: 18px 0 0;
+      color: #e7d3a8;
+      font-size: 11px;
+      font-weight: 750;
+      letter-spacing: 2px;
+    }
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid var(--line);
+      box-shadow: 0 3px 12px rgba(18,55,40,.05);
+      backdrop-filter: blur(8px);
+    }
+    .nav-inner {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px 25px;
+      width: min(1050px, 100%);
+      margin: auto;
+      padding: 13px 16px;
+    }
+    .nav a {
+      color: var(--green);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .nav a:hover { color: #a8792d; }
+    .container { width: min(930px, calc(100% - 32px)); margin: 30px auto 55px; }
+    .top-label {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 5px 11px;
+      border: 1px solid #e8ddc6;
+      border-radius: 30px;
+      background: #fbf8f0;
+      color: #98702d;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+    .section, .promise, .footer {
+      margin: 16px 0;
+      padding: 25px 28px;
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: 0 5px 22px rgba(22,55,39,.045);
+    }
+    .section .index {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin: 0 0 12px;
+      color: var(--green);
+      font-size: 22px;
+      line-height: 1.35;
+    }
+    h3 { margin: 18px 0 8px; color: var(--green); font-size: 16px; }
+    p { margin: 8px 0; }
+    ul { margin: 9px 0 13px; padding-left: 23px; }
+    li { margin: 5px 0; padding-left: 2px; }
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 20px;
+    }
+    .meta div {
+      padding: 12px 14px;
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: 10px;
+      background: rgba(255,255,255,.08);
+      color: #f1f5f2;
+      font-size: 13px;
+    }
+    .meta strong { display: block; color: #e9d4a8; font-size: 11px; text-transform: uppercase; letter-spacing: .7px; }
+    .notice {
+      margin-top: 15px;
+      padding: 14px 16px;
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      background: #faf7ef;
+      font-size: 14px;
+    }
+    .privacy-link, .contact-link { color: var(--green); font-weight: 700; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 15px;
+    }
+    .contact-item {
+      padding: 13px 15px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fbfcfb;
+      overflow-wrap: anywhere;
+    }
+    .contact-item strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: .7px;
+      text-transform: uppercase;
+    }
+    .contact-item a { color: var(--green); text-decoration: none; font-weight: 700; }
+    form { margin-top: 17px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .field { margin-bottom: 14px; }
+    label { display: block; margin-bottom: 6px; color: #34443b; font-size: 13px; font-weight: 700; }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 13px;
+      border: 1px solid #dce5de;
+      border-radius: 8px;
+      outline: none;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+      font-size: 14px;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: #6c9a82;
+      box-shadow: 0 0 0 3px rgba(35,99,77,.1);
+    }
+    textarea { min-height: 125px; resize: vertical; }
+    .check-row { display: flex; align-items: flex-start; gap: 10px; margin: 10px 0 18px; font-size: 13px; }
+    .check-row input { width: 17px; height: 17px; margin-top: 3px; flex: 0 0 auto; }
+    .check-row label { margin: 0; font-weight: 500; }
+    button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 19px;
+      border: 0;
+      border-radius: 8px;
+      background: var(--green);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 750;
+      cursor: pointer;
+    }
+    button:hover { background: var(--green-dark); }
+    .form-status { margin-top: 12px; color: var(--muted); font-size: 13px; }
+    .promise { text-align: center; padding: 30px 25px; background: linear-gradient(135deg,#fff,#f8faf7); }
+    .promise .mark { font-size: 25px; }
+    .promise h2 { margin-top: 5px; }
+    .footer { text-align: center; color: var(--muted); font-size: 13px; }
+    .footer strong { color: var(--green); }
+    .footer p { margin: 5px 0; }
+    @media (max-width: 650px) {
+      .hero { padding: 38px 17px 30px; }
+      .container { width: calc(100% - 20px); margin-top: 18px; }
+      .section, .promise, .footer { padding: 20px 18px; }
+      .meta, .contact-grid, .form-grid { grid-template-columns: 1fr; }
+      .nav-inner { gap: 9px 15px; }
+      .nav a { font-size: 12px; }
+      h2 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="shield" aria-hidden="true">🛡️</div>
+    <h1>MITRA SARV SAMAJ SEVA FOUNDATION</h1>
+    <h2>Child Safety Standards Policy</h2>
+    <p class="tagline">Protecting Children. Promoting Safety. Building a Responsible Digital Community.</p>
+    <p class="eyebrow">CHILD PROTECTION &amp; ONLINE SAFETY</p>
+    <div class="meta">
+      <div><strong>Effective Date</strong>24 November 2026</div>
+      <div><strong>Organization</strong>Mitra Sarv Samaj Seva Foundation</div>
+      <div><strong>Location</strong>India</div>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#overview">Overview</a>
+      <a href="#commitment">Our Commitment</a>
+      <a href="#prohibited">Prohibited Activities</a>
+      <a href="#reporting">Reporting</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="section" id="overview">
+      <span class="top-label">Official Policy</span>
+      <h2>Child Safety Standards</h2>
+      <p>Mitra Sarv Samaj Seva Foundation is committed to maintaining a safe and responsible digital environment. We take child protection seriously and do not tolerate any form of Child Sexual Abuse and Exploitation (CSAE).</p>
+      <p>This policy applies to our official website, mobile application and associated digital services, where applicable.</p>
+    </section>
+
+    <section class="section" id="commitment">
+      <span class="index">01 / Our Commitment</span>
+      <h2>Zero Tolerance for Child Sexual Abuse and Exploitation</h2>
+      <p>Mitra Sarv Samaj Seva Foundation maintains a zero-tolerance approach towards Child Sexual Abuse and Exploitation (CSAE) and Child Sexual Abuse Material (CSAM).</p>
+      <div class="notice"><strong>Our Commitment:</strong> We prohibit the use of our application and associated services for any activity that exploits, abuses or endangers children.</div>
+      <p>We aim to promote a safe digital environment through appropriate policies, reporting procedures and responsible handling of child safety concerns.</p>
+    </section>
+
+    <section class="section" id="prohibited">
+      <span class="index">02 / Prohibited Activities</span>
+      <h2>Activities Strictly Prohibited</h2>
+      <p>The following activities are strictly prohibited on the Foundation's digital platforms and in connection with its services:</p>
+      <ul>
+        <li>Creating, uploading, sharing or distributing Child Sexual Abuse Material (CSAM).</li>
+        <li>Sexual exploitation or abuse of children.</li>
+        <li>Grooming or attempting to groom a minor.</li>
+        <li>Sexualisation of children.</li>
+        <li>Sextortion or threats involving minors.</li>
+        <li>Trafficking or solicitation of children for sexual exploitation.</li>
+        <li>Encouraging, facilitating or promoting any form of child abuse.</li>
+        <li>Using digital services to contact or exploit children for unlawful purposes.</li>
+      </ul>
+      <p>Any violation may result in appropriate action, including content removal, account suspension or termination where applicable, and reporting to relevant authorities.</p>
+    </section>
+
+    <section class="section">
+      <span class="index">03 / User Responsibilities</span>
+      <h2>Responsible Use of the Platform</h2>
+      <p>Users are expected to use the Foundation's website and mobile application responsibly and comply with applicable laws and these Child Safety Standards.</p>
+      <ul>
+        <li>Do not upload or share content that exploits or endangers children.</li>
+        <li>Report suspected child safety violations.</li>
+        <li>Do not use the platform to exploit or harass minors.</li>
+        <li>Respect children's privacy and personal information.</li>
+        <li>Cooperate with legitimate safety reviews and investigations.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="reporting">
+      <span class="index">04 / Reporting Mechanism</span>
+      <h2>How to Report a Child Safety Concern</h2>
+      <p>We encourage users to report suspected child abuse, exploitation, inappropriate content or any child safety concern associated with our website or mobile application.</p>
+      <h3>Reporting Options</h3>
+      <ul>
+        <li>Use the in-app Report, Help or Contact facility, where available.</li>
+        <li>Submit a report through the Child Safety Reporting Form below.</li>
+        <li>Contact the Foundation through its official email address or telephone number.</li>
+      </ul>
+      <div class="notice"><strong>Important Safety Notice:</strong> Do not upload, attach, download or forward suspected illegal child sexual abuse material. Do not include unnecessary identifying information about a child.</div>
+    </section>
+
+    <section class="section">
+      <span class="index">05 / Review &amp; Action</span>
+      <h2>Handling of Child Safety Reports</h2>
+      <p>When the Foundation obtains actual knowledge of suspected CSAM or child exploitation connected with its services, appropriate action will be taken in accordance with applicable laws and organizational procedures.</p>
+      <p>Appropriate action may include:</p>
+      <ul>
+        <li>Reviewing reported safety concerns.</li>
+        <li>Removing or restricting prohibited content.</li>
+        <li>Restricting or terminating violating accounts, where applicable.</li>
+        <li>Preserving relevant information where legally required.</li>
+        <li>Reporting suspected or confirmed CSAM to appropriate authorities as required by law.</li>
+        <li>Cooperating with lawful investigations.</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <span class="index">06 / Legal Compliance</span>
+      <h2>Compliance with Applicable Laws</h2>
+      <p>Mitra Sarv Samaj Seva Foundation aims to comply with applicable child protection, online safety and digital platform regulations.</p>
+      <p>This includes relevant laws in India and other jurisdictions where the Foundation's application or services are made available.</p>
+      <p>Where required by law, suspected or confirmed child exploitation incidents will be reported to appropriate authorities.</p>
+    </section>
+
+    <section class="section">
+      <span class="index">07 / Privacy &amp; Protection</span>
+      <h2>Privacy and Confidentiality</h2>
+      <p>Child safety reports and related information will be handled with appropriate confidentiality and access restrictions.</p>
+      <p>Personal information associated with reports will be processed in accordance with applicable privacy laws and our Privacy Policy.</p>
+      <p><a class="privacy-link" href="https://moxbalotra.github.io/privacy-policy/">View Privacy Policy →</a></p>
+    </section>
+
+    <section class="section" id="contact">
+      <span class="index">08 / Official Contact</span>
+      <h2>Child Safety Point of Contact</h2>
+      <p>Mitra Sarv Samaj Seva Foundation provides an official communication channel for child safety concerns, including Child Sexual Abuse and Exploitation (CSAE), Child Sexual Abuse Material (CSAM) and other child protection matters.</p>
+      <h3>Mitra Sarv Samaj Seva Foundation</h3>
+      <div class="contact-grid">
+        <div class="contact-item"><strong>Organization</strong>Mitra Sarv Samaj Seva Foundation</div>
+        <div class="contact-item"><strong>Official Email</strong><a href="mailto:morihix@gmail.com">morihix@gmail.com</a></div>
+        <div class="contact-item"><strong>Contact Number</strong><a href="tel:+919414147700">+91 9414147700</a></div>
+        <div class="contact-item"><strong>Office Address</strong>Morihix Digital HQ,<br>Near Aainath Goushala,<br>Balotra, Rajasthan - 344922,<br>India.</div>
+      </div>
+      <p style="margin-top:16px"><a class="contact-link" href="mailto:morihix@gmail.com">Contact Child Safety Team (morihix@gmail.com)</a></p>
+    </section>
+
+    <section class="section">
+      <span class="index">09 / Confidential Reporting</span>
+      <h2>Submit a Child Safety Report</h2>
+      <p>If you have noticed a suspected violation of our Child Safety Standards, please use this form to report your concern to the Foundation.</p>
+      <div class="notice"><strong>Important:</strong> Please provide only the information necessary to understand the concern. Never upload or attach suspected illegal material or unnecessary personal information about a child.</div>
+
+      <form id="reportForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="reportName">Your Name *</label>
+            <input id="reportName" name="name" type="text" placeholder="Enter your name" required>
+          </div>
+          <div class="field">
+            <label for="reportEmail">Your Email Address *</label>
+            <input id="reportEmail" name="email" type="email" placeholder="Enter your email address" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="reportType">Type of Report *</label>
+          <select id="reportType" name="type" required>
+            <option value="">Select</option>
+            <option>Child safety concern</option>
+            <option>Suspected child exploitation</option>
+            <option>Inappropriate content</option>
+            <option>Other child protection concern</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="reportLocation">Where did you notice this concern?</label>
+          <input id="reportLocation" name="location" type="text" placeholder="App section or relevant details">
+        </div>
+        <div class="field">
+          <label for="reportDescription">Description of Concern *</label>
+          <textarea id="reportDescription" name="description" required></textarea>
+        </div>
+        <div class="check-row">
+          <input id="reportConfirm" type="checkbox" required>
+          <label for="reportConfirm">I confirm that the information provided is accurate to the best of my knowledge and I understand that it will be used to review this report.</label>
+        </div>
+        <button type="submit">✉ Submit Child Safety Report</button>
+        <p class="form-status" id="formStatus" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section">
+      <span class="index">10 / Policy Updates</span>
+      <h2>Changes to This Policy</h2>
+      <p>We may update these Child Safety Standards from time to time to reflect changes in applicable laws, Google Play requirements, technology or organizational procedures.</p>
+      <p>The latest version will remain publicly accessible on this page. Users are encouraged to review this policy periodically.</p>
+    </section>
+
+    <section class="promise">
+      <div class="mark">🛡️</div>
+      <span class="index">Our Promise</span>
+      <h2>Building a Safer Digital Environment</h2>
+      <p>Protecting children is a shared responsibility. Mitra Sarv Samaj Seva Foundation is committed to maintaining appropriate child safety standards and addressing concerns through responsible procedures.</p>
+      <p><strong>Mitra Sarv Samaj Seva Foundation</strong><br>Committed to Safety, Responsibility and Social Welfare.</p>
+    </section>
+
+    <footer class="footer">
+      <p><strong>MITRA SARV SAMAJ SEVA FOUNDATION</strong></p>
+      <p>Child Safety Standards Policy</p>
+      <p>Child Protection | Online Safety | Social Welfare</p>
+      <p>Contact: <a class="contact-link" href="mailto:morihix@gmail.com">morihix@gmail.com</a></p>
+      <p>Website Support: <a class="contact-link" href="https://morihix.com" target="_blank" rel="noopener">Morihix Digital</a></p>
+      <p>© 2026 Mitra Sarv Samaj Seva Foundation. All Rights Reserved. Design &amp; Developed By Morihix Private Limited</p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("reportForm").addEventListener("submit", function (event) {
+      event.preventDefault();
+      const name = document.getElementById("reportName").value.trim();
+      const email = document.getElementById("reportEmail").value.trim();
+      const type = document.getElementById("reportType").value;
+      const location = document.getElementById("reportLocation").value.trim();
+      const description = document.getElementById("reportDescription").value.trim();
+      const confirmed = document.getElementById("reportConfirm").checked;
+      if (!confirmed) return;
+
+      const subject = encodeURIComponent("Child Safety Report – Mitra Sarv Samaj Seva Foundation");
+      const body = encodeURIComponent(
+        "Child Safety Report\n\n" +
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n" +
+        "Type of Report: " + type + "\n" +
+        "Where noticed: " + (location || "Not provided") + "\n\n" +
+        "Description of Concern:\n" + description + "\n\n" +
+        "I confirm that the information provided is accurate to the best of my knowledge."
+      );
+      document.getElementById("formStatus").textContent =
+        "Your email application has been requested to open with your report details. Please review the message and press Send to submit your report.";
+      window.location.href = "mailto:morihix@gmail.com?subject=" + subject + "&body=" + body;
+    });
+  </script>
+</body>
+</html>
